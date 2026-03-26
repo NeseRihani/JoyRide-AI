@@ -11,6 +11,11 @@ Instead of just asking how to get from point A to B quickly, JoyRideAI asks: "Ho
 ## ⚙️ Core Components
 * **📲 Smart Mobile Assistant (React Native):** Allows passengers to check real-time crowd levels and choose comfort-oriented routes.
 * **💻 Decision Support Web Dashboard (React.js):** A real-time monitoring panel for operators to manage station density and optimize dispatching.
+![WhatsApp Image 2026-03-26 at 22 42 30 (1)](https://github.com/user-attachments/assets/630ca252-2b63-4579-ba27-eaef194bec22)
+*Live tracking of active transit stations across Istanbul, highlighting high and low-density zones.*
+![WhatsApp Image 2026-03-26 at 22 42 30](https://github.com/user-attachments/assets/d42d0820-5157-4e95-9167-af824fdc9ecf)
+*Detailed station view showing real-time capacity, passenger counts, and AI-driven hourly density predictions (e.g., Zincirlikuyu Metrobüs).*
+
 
 ## 🤖 AI & Algorithm Depth
 * **Density Prediction:** Trained on hourly passenger data, the ML models predict station occupancy with 99.83% accuracy.
